@@ -1,0 +1,11 @@
+question,optionA,optionB,optionC,optionD,answer
+"p5.js 是什麼?","一種飲料","一個程式語言函式庫","一座山","一本書",B
+"setup() 函式執行幾次?","一次","兩次","無限次","由滑鼠決定",A
+"draw() 函式執行頻率如何?","只執行一次","每秒一次","無限循環執行","當有錯誤時才執行",C
+"哪個函式用於載入表格資料?","loadData()","loadText()","loadTable()","loadCSV()",C
+"p5.js 的主要用途是什麼?","數據庫管理","遊戲開發和互動藝術","文字處理","硬體控制",B
+"哪個顏色模式的取值範圍通常是 0 到 255?","HSB","RGB","CMYK","LAB",B
+"如何讓畫布的背景色在每幀都刷新?","在 draw() 中設定 background()","只在 setup() 中設定 background()","使用 noLoop()","設定 frameRate(0)",A
+"哪個函式可以改變形狀的繪製方式?","rectMode()","shapeMode()","alignMode()","drawMode()",A
+"要繪製一個圓形應該使用哪個函式?","rectangle()","point()","ellipse()","arc()",C
+"p5.js 畫布的預設座標原點(0,0)在哪裡?","畫布中央","右下角","左下角","左上角",D
